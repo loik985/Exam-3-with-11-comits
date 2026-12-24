@@ -379,3 +379,50 @@ button {
     line-height: 20px;
     margin: 5px 0;
 }
+
+.marker22 {
+    max-width: 1200px;
+    text-align: center;
+    padding: 70px 40px 80px;
+    background: white;
+    margin: auto;
+}
+
+.marker22 h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #193765;
+    margin: 0 0 60px;
+    position: relative;
+}
+.marker23 {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: top;
+    width: 22%;
+    margin: 0 1%;
+    text-align: center;
+}
+.marker23 img {
+    width: 90px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+.marker23 h4 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: #193765;
+    margin: 0 0 14px;
+}
+.marker23 p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 21px;
+    color: #999fa9;
+    margin: 0;
+    max-width: 230px;
+}
