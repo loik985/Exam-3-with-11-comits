@@ -141,6 +141,9 @@ button {
     font-size: 9px;
     padding-left: 14px;
 }
+.marker11{
+    accent-color: #ffc33e;
+}
 .marker12 {
     width: 322px;
     height: 435px;
@@ -425,4 +428,37 @@ button {
     color: #999fa9;
     margin: 0;
     max-width: 230px;
+}
+.underline{
+    border-bottom: 4px solid #ffca42;
+}
+.marker24{
+    max-width: 1200px;
+    margin: auto;
+    background-color: #172d50;
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 40px;
+}
+.marker24-text{
+    width: 50%;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    text-align: start;
+    gap: 120px;
+    color: white;
+}
+.marker24-button{
+    padding: 20px;
+    width: 170px;
+    background-color: #172d50;
+    border: 3px solid #ffc33e;
+    color: white;
+}
+.marker24-button:hover{
+    background-color: #ffc33e;
+    border: #172d50;
+    color: black;
 }
