@@ -276,12 +276,13 @@ button {
     justify-content: center;
 }
 .marker18 {
+    max-width: 1200px;
     display: flex;
     align-items: center;
     justify-content: space-around;
-    gap: 120px;
     padding: 50px 20px;
     background: #f4f7fc;
+    margin: auto;
 }
 .marker19 {
     position: relative;
