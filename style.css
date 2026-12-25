@@ -746,6 +746,8 @@ button {
     transform: translateY(45px);
 }
 .marker42 {
+    max-width: 1200px;
+    margin: auto;
     background: #f3f6fc;
     padding: 70px 40px 55px;
     text-align: center;
