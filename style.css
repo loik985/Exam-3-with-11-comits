@@ -527,3 +527,107 @@ button {
     object-fit: cover;
     box-shadow: 0 2px 12px #bfc6ce;
 }
+.marker30 {
+    background: #f3f6fc;
+    padding: 65px 40px 70px;
+    text-align: center;
+}
+.marker30 h1 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+    color: #193765;
+    margin: 0 0 40px;
+}
+.marker30 h1::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    background: #ffca42;
+    margin: 16px auto 0;
+}
+.marker31 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 18px;
+    max-width: 766px;
+    margin: 0 auto 40px;
+}
+.marker32 {
+    background: white;
+    padding: 24px;
+    text-align: left;
+    height: 143px;
+    box-sizing: border-box;
+}
+.marker32 h3 {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #193765;
+    margin: 0 0 14px;
+}
+.marker32 p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 20px;
+    color: #999fa9;
+    margin: 0 0 8px;
+}
+.marker33 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+.marker33 span {
+    font-family: Georgia, serif;
+    font-size: 13px;
+    color: #193765;
+}
+.marker33 span::before {
+    content: "";
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #ffca42;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+.marker33 small {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    color: #999fa9;
+    margin-right: 12px;
+}
+.marker30 button {
+    width: 253px;
+    height: 45px;
+    background: #ffca42;
+    border: none;
+    color: #193765;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.marker30 button:hover {
+    background: #193765;
+    color: white;
+}
+.marker34 p {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #999fa9;
+    margin: 0 0 5px;
+}
+.marker34{
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #193765;
+}
+.marker34 small {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #999fa9;
+}
