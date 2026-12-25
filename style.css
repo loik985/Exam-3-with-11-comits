@@ -528,6 +528,8 @@ button {
     box-shadow: 0 2px 12px #bfc6ce;
 }
 .marker30 {
+    max-width: 1200px;
+    margin: auto;
     background: #f3f6fc;
     padding: 65px 40px 70px;
     text-align: center;
@@ -823,7 +825,7 @@ button {
 .marker47 {
     background: #ffca42;
     margin: 90px auto;
-    max-width: 1200px;
+    max-width: 1000px;
     height: 480px;
     border-radius: 5px;
     box-shadow: 0 3px 15px #d5d5d5;
@@ -884,6 +886,8 @@ button {
     background: #102746;
 }
 .marker49 {
+    max-width: 1200px;
+    margin: auto;
     background: #193765;
     color: white;
     padding: 70px 55px 15px;
